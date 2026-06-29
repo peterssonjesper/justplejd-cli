@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/gloriaoracle/justplejd-cli/internal/testutil"
-	"github.com/gloriaoracle/justplejd-cli/pkg/ble"
-	"github.com/gloriaoracle/justplejd-cli/pkg/crypto"
-	"github.com/gloriaoracle/justplejd-cli/pkg/protocol"
+	"github.com/peterssonjesper/justplejd-cli/internal/testutil"
+	"github.com/peterssonjesper/justplejd-cli/pkg/ble"
+	"github.com/peterssonjesper/justplejd-cli/pkg/crypto"
+	"github.com/peterssonjesper/justplejd-cli/pkg/protocol"
 )
 
 const testCryptoKey = "0123456789ABCDEF0123456789ABCDEF"

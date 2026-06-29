@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gloriaoracle/justplejd-cli/pkg/crypto"
-	"github.com/gloriaoracle/justplejd-cli/pkg/protocol"
+	"github.com/peterssonjesper/justplejd-cli/pkg/crypto"
+	"github.com/peterssonjesper/justplejd-cli/pkg/protocol"
 )
 
 // BLE UUIDs for Plejd service and characteristics.

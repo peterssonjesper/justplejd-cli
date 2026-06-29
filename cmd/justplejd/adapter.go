@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gloriaoracle/justplejd-cli/pkg/ble"
+	"github.com/peterssonjesper/justplejd-cli/pkg/ble"
 	"tinygo.org/x/bluetooth"
 )
 

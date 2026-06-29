@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/gloriaoracle/justplejd-cli/pkg/ble"
+	"github.com/peterssonjesper/justplejd-cli/pkg/ble"
 )
 
 // WriteRecord records a write to a characteristic.
